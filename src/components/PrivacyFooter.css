@@ -1,0 +1,18 @@
+
+.privacyFooter {
+  text-align: center;
+  padding: 30px 0;
+  color: white;
+  font-size: 0.9rem;
+}
+
+.footer-link {
+  color: white;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.footer-link:hover {
+  color: white;
+  text-decoration: underline;
+}

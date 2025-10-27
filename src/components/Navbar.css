@@ -1,0 +1,45 @@
+.navbar {
+  position: absolute;
+  top: 30px;
+  right: 40px;
+}
+
+.navbar ul {
+  display: flex;
+  gap: 24px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+
+.navbar a {
+  color: black;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 1.1rem;
+  position: relative;
+  padding-bottom: 4px;
+  transition: color 0.2s;
+}
+
+/* underline on hover */
+.navbar a:hover::after {
+  width: 100%;
+}
+
+/* underline for the active one */
+.navbar a.active::after {
+  width: 100%;
+}
+
+.navbar a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  height: 2px;
+  width: 0;
+  background-color: black;
+  transition: width 0.25s ease;
+}

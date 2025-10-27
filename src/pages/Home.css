@@ -1,0 +1,11 @@
+.Home {
+  position: relative;
+  height: 100vh;
+  background-image: url("../assets/golfcourse.jpg");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+  min-width: 1400px;
+  min-height: 400px;
+}
